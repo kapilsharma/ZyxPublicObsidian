@@ -1,0 +1,114 @@
+{
+  "theme": "light",
+  "cardFontSize": 13,
+  "progressColorStart": "#d93a3a",
+  "progressColorEnd": "#2e9e4f",
+  "cardImageMaxHeight": 120,
+  "cardImageTitle": "right",
+  "previewPosition": "left",
+  "boardNoteView": "panel",
+  "notePanelFraction": 0.5,
+  "editorStyles": {
+    "headings": [
+      {
+        "size": 28,
+        "color": {
+          "light": "#3b82f6",
+          "dark": "#60a5fa"
+        }
+      },
+      {
+        "size": 24,
+        "color": {
+          "light": "#8b5cf6",
+          "dark": "#a78bfa"
+        }
+      },
+      {
+        "size": 20,
+        "color": {
+          "light": "#06b6d4",
+          "dark": "#22d3ee"
+        }
+      },
+      {
+        "size": 17,
+        "color": {
+          "light": "#10b981",
+          "dark": "#34d399"
+        }
+      },
+      {
+        "size": 15,
+        "color": {
+          "light": "#f59e0b",
+          "dark": "#fbbf24"
+        }
+      },
+      {
+        "size": 14,
+        "color": {
+          "light": "#ec4899",
+          "dark": "#f472b6"
+        }
+      }
+    ],
+    "bold": {
+      "light": "#1d4ed8",
+      "dark": "#93c5fd"
+    },
+    "italic": {
+      "light": "#7c3aed",
+      "dark": "#c4b5fd"
+    },
+    "boldItalic": {
+      "light": "#be123c",
+      "dark": "#fda4af"
+    },
+    "strikethrough": {
+      "light": "#9ca3af",
+      "dark": "#6b7280"
+    },
+    "highlightBg": {
+      "light": "#fef08a",
+      "dark": "#78350f"
+    },
+    "inlineCodeBg": {
+      "light": "#eef2ff",
+      "dark": "#312e5b"
+    },
+    "codeBlockBg": {
+      "light": "#f1f5f9",
+      "dark": "#1e293b"
+    },
+    "linkColor": {
+      "light": "#2563eb",
+      "dark": "#60a5fa"
+    },
+    "blockquoteColor": {
+      "light": "#94a3b8",
+      "dark": "#64748b"
+    },
+    "bodyFont": "sans",
+    "bodySize": 14,
+    "bodyColor": {
+      "light": "#1c1c1e",
+      "dark": "#e8e8ea"
+    },
+    "lineHeight": 1.6
+  },
+  "showWordCount": true,
+  "nodeWidth": 180,
+  "nodeHeight": 64,
+  "generationGap": 90,
+  "siblingGap": 28,
+  "partnerGap": 36,
+  "nodeFontSize": 13,
+  "escapeClosesSideNote": true,
+  "progressBarHeight": 3,
+  "swappedBoards": [],
+  "swappedHeaderWidths": {},
+  "cardDateCalendars": {},
+  "calendarViews": {},
+  "noteViewTabDefault": true
+}
