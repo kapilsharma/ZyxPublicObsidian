@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 5,
+  "name": "Structures",
+  "timelineLabel": "Chapter",
+  "rowLabel": "Thread",
+  "kind": "general",
+  "timelineLevelLabels": [
+    "Act",
+    "Chapter"
+  ],
+  "boards": [
+    "overview",
+    "classic",
+    "journeys",
+    "pace",
+    "genre",
+    "beyond-conflict",
+    "short-fiction",
+    "character-arcs",
+    "twenty-seven"
+  ],
+  "created": "2026-12-25",
+  "lastOpened": "2026-12-25",
+  "families": {},
+  "familiesFromNames": true
+}

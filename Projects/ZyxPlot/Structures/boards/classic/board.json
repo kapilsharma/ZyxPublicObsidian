@@ -1,0 +1,395 @@
+{
+  "id": "classic",
+  "name": "Classic shapes",
+  "description": "The general shapes most other structures build on, for any novel. Each act, stage and beat where it usually falls in a three-act book of 20 chapters.",
+  "cards": [
+    {
+      "id": "card-a018c989",
+      "noteUid": "n_2b94a081",
+      "rowId": "three-act-acts",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-c4bf9d15",
+      "noteUid": "n_0929db24",
+      "rowId": "three-act-acts",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-4780892d",
+      "noteUid": "n_f536d1fd",
+      "rowId": "three-act-acts",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-576fd085",
+      "noteUid": "n_1084635f",
+      "rowId": "three-act-beats",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-02"
+    },
+    {
+      "id": "card-7e5ebaf8",
+      "noteUid": "n_1e94dc57",
+      "rowId": "three-act-beats",
+      "colStart": "chapter-03",
+      "colEnd": "chapter-03"
+    },
+    {
+      "id": "card-c65fcf19",
+      "noteUid": "n_ed3ad881",
+      "rowId": "three-act-beats",
+      "colStart": "chapter-05",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-d07d21dd",
+      "noteUid": "n_63028b1b",
+      "rowId": "three-act-beats",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-c334b5d9",
+      "noteUid": "n_af5a8b52",
+      "rowId": "three-act-beats",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-11"
+    },
+    {
+      "id": "card-44a10be1",
+      "noteUid": "n_fd0448fc",
+      "rowId": "three-act-beats",
+      "colStart": "chapter-12",
+      "colEnd": "chapter-14"
+    },
+    {
+      "id": "card-e10c3891",
+      "noteUid": "n_a007a751",
+      "rowId": "three-act-beats",
+      "colStart": "chapter-15",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-a9877b01",
+      "noteUid": "n_03af96ca",
+      "rowId": "three-act-beats",
+      "colStart": "chapter-17",
+      "colEnd": "chapter-19"
+    },
+    {
+      "id": "card-0b2c3370",
+      "noteUid": "n_a51f8544",
+      "rowId": "three-act-beats",
+      "colStart": "chapter-20",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-87be9dd4",
+      "noteUid": "n_ce0336b0",
+      "rowId": "seven-point-beats",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-01"
+    },
+    {
+      "id": "card-63706060",
+      "noteUid": "n_7984e75c",
+      "rowId": "seven-point-beats",
+      "colStart": "chapter-05",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-33ff37d4",
+      "noteUid": "n_5becbace",
+      "rowId": "seven-point-beats",
+      "colStart": "chapter-08",
+      "colEnd": "chapter-08"
+    },
+    {
+      "id": "card-57e5053b",
+      "noteUid": "n_69d88eaf",
+      "rowId": "seven-point-beats",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-11"
+    },
+    {
+      "id": "card-fa472080",
+      "noteUid": "n_5f8a4415",
+      "rowId": "seven-point-beats",
+      "colStart": "chapter-13",
+      "colEnd": "chapter-13"
+    },
+    {
+      "id": "card-647de901",
+      "noteUid": "n_65075a51",
+      "rowId": "seven-point-beats",
+      "colStart": "chapter-15",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-392573d2",
+      "noteUid": "n_14e90a00",
+      "rowId": "seven-point-beats",
+      "colStart": "chapter-19",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-6d3807c9",
+      "noteUid": "n_656cc9a0",
+      "rowId": "freytag-acts",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-03"
+    },
+    {
+      "id": "card-d8252bb8",
+      "noteUid": "n_39982700",
+      "rowId": "freytag-acts",
+      "colStart": "chapter-04",
+      "colEnd": "chapter-09"
+    },
+    {
+      "id": "card-10a97ef1",
+      "noteUid": "n_e5b99b76",
+      "rowId": "freytag-acts",
+      "colStart": "chapter-10",
+      "colEnd": "chapter-11"
+    },
+    {
+      "id": "card-2efd5542",
+      "noteUid": "n_e6326c09",
+      "rowId": "freytag-acts",
+      "colStart": "chapter-12",
+      "colEnd": "chapter-17"
+    },
+    {
+      "id": "card-32f3d6ac",
+      "noteUid": "n_fce2b2a6",
+      "rowId": "freytag-acts",
+      "colStart": "chapter-18",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-5ce42152",
+      "noteUid": "n_d01ffbd5",
+      "rowId": "freytag-beats",
+      "colStart": "chapter-03",
+      "colEnd": "chapter-03"
+    },
+    {
+      "id": "card-d8acfe09",
+      "noteUid": "n_76ea119a",
+      "rowId": "freytag-beats",
+      "colStart": "chapter-10",
+      "colEnd": "chapter-11"
+    },
+    {
+      "id": "card-b2c8768b",
+      "noteUid": "n_354d047c",
+      "rowId": "freytag-beats",
+      "colStart": "chapter-12",
+      "colEnd": "chapter-12"
+    },
+    {
+      "id": "card-b5456013",
+      "noteUid": "n_75e4f8bc",
+      "rowId": "freytag-beats",
+      "colStart": "chapter-17",
+      "colEnd": "chapter-17"
+    },
+    {
+      "id": "card-3f77655b",
+      "noteUid": "n_06b33119",
+      "rowId": "freytag-beats",
+      "colStart": "chapter-19",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-397a09fc",
+      "noteUid": "n_72ca46c3",
+      "rowId": "weiland-acts",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-0ac07f70",
+      "noteUid": "n_fb9b9845",
+      "rowId": "weiland-acts",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-a1491c53",
+      "noteUid": "n_1f2f3e77",
+      "rowId": "weiland-acts",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-5961d691",
+      "noteUid": "n_68e2f374",
+      "rowId": "weiland-beats",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-01"
+    },
+    {
+      "id": "card-da0060be",
+      "noteUid": "n_795dc9aa",
+      "rowId": "weiland-beats",
+      "colStart": "chapter-03",
+      "colEnd": "chapter-03"
+    },
+    {
+      "id": "card-df214da6",
+      "noteUid": "n_548663fa",
+      "rowId": "weiland-beats",
+      "colStart": "chapter-05",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-7b89646f",
+      "noteUid": "n_1b4e22aa",
+      "rowId": "weiland-beats",
+      "colStart": "chapter-08",
+      "colEnd": "chapter-08"
+    },
+    {
+      "id": "card-0934a010",
+      "noteUid": "n_34d8f895",
+      "rowId": "weiland-beats",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-11"
+    },
+    {
+      "id": "card-33bb287b",
+      "noteUid": "n_e0bacb65",
+      "rowId": "weiland-beats",
+      "colStart": "chapter-13",
+      "colEnd": "chapter-13"
+    },
+    {
+      "id": "card-325e5ead",
+      "noteUid": "n_23a52846",
+      "rowId": "weiland-beats",
+      "colStart": "chapter-15",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-4e829670",
+      "noteUid": "n_0e0fb600",
+      "rowId": "weiland-beats",
+      "colStart": "chapter-17",
+      "colEnd": "chapter-19"
+    },
+    {
+      "id": "card-b6399b50",
+      "noteUid": "n_964b5f80",
+      "rowId": "weiland-beats",
+      "colStart": "chapter-20",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-fb985817",
+      "noteUid": "n_16140d0e",
+      "rowId": "watts-beats",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-02"
+    },
+    {
+      "id": "card-af85401b",
+      "noteUid": "n_90d86f71",
+      "rowId": "watts-beats",
+      "colStart": "chapter-03",
+      "colEnd": "chapter-03"
+    },
+    {
+      "id": "card-cd2acaa1",
+      "noteUid": "n_dd922d00",
+      "rowId": "watts-beats",
+      "colStart": "chapter-04",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-a9115e5a",
+      "noteUid": "n_9da757db",
+      "rowId": "watts-beats",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-14"
+    },
+    {
+      "id": "card-1821e1d8",
+      "noteUid": "n_d28f9510",
+      "rowId": "watts-beats",
+      "colStart": "chapter-15",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-727ff989",
+      "noteUid": "n_290883a0",
+      "rowId": "watts-beats",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-18"
+    },
+    {
+      "id": "card-bd0def45",
+      "noteUid": "n_246e9b95",
+      "rowId": "watts-beats",
+      "colStart": "chapter-19",
+      "colEnd": "chapter-19"
+    },
+    {
+      "id": "card-165e2a9a",
+      "noteUid": "n_378c46bb",
+      "rowId": "watts-beats",
+      "colStart": "chapter-20",
+      "colEnd": "chapter-20"
+    }
+  ],
+  "hiddenRows": [],
+  "hiddenCols": [],
+  "presets": [],
+  "colOrder": [],
+  "collapsedRowGroups": [],
+  "collapsedColGroups": [],
+  "zoom": 1,
+  "views": [],
+  "members": [
+    "three-act-acts",
+    "three-act-beats",
+    "seven-point-beats",
+    "freytag-acts",
+    "freytag-beats",
+    "weiland-acts",
+    "weiland-beats",
+    "watts-beats"
+  ],
+  "rowOrder": [
+    "three-act-acts",
+    "three-act-beats",
+    "seven-point-beats",
+    "freytag-acts",
+    "freytag-beats",
+    "weiland-acts",
+    "weiland-beats",
+    "watts-beats"
+  ],
+  "rowGroupOrder": [
+    "Three-Act Structure",
+    "Seven-Point Story Structure",
+    "Freytag's Pyramid",
+    "K.M. Weiland's Structure",
+    "Nigel Watts' Eight-Point Arc"
+  ],
+  "rowGroups": {
+    "three-act-acts": "Three-Act Structure",
+    "three-act-beats": "Three-Act Structure",
+    "seven-point-beats": "Seven-Point Story Structure",
+    "freytag-acts": "Freytag's Pyramid",
+    "freytag-beats": "Freytag's Pyramid",
+    "weiland-acts": "K.M. Weiland's Structure",
+    "weiland-beats": "K.M. Weiland's Structure",
+    "watts-beats": "Nigel Watts' Eight-Point Arc"
+  }
+}

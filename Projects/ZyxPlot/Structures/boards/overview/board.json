@@ -1,0 +1,713 @@
+{
+  "id": "overview",
+  "name": "Overview",
+  "description": "Every structure in this project at a glance: what it is, when to use it, its shape, and what to watch out for. Grouped by family; each family has its own board.",
+  "cards": [
+    {
+      "id": "card-44e31b72",
+      "noteUid": "n_f485c5db",
+      "rowId": "overview-three-act",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-08b7844d",
+      "noteUid": "n_6fd9226b",
+      "rowId": "overview-three-act",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-a1b050ae",
+      "noteUid": "n_d5dccb08",
+      "rowId": "overview-three-act",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-dd22ca3d",
+      "noteUid": "n_92e6948b",
+      "rowId": "overview-three-act",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-2daf77bd",
+      "noteUid": "n_041c309e",
+      "rowId": "overview-seven-point",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-c20129f9",
+      "noteUid": "n_66a4eb77",
+      "rowId": "overview-seven-point",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-e939016c",
+      "noteUid": "n_b1d2ba9f",
+      "rowId": "overview-seven-point",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-8393f41c",
+      "noteUid": "n_4749aca0",
+      "rowId": "overview-seven-point",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-54022696",
+      "noteUid": "n_ee97a6f5",
+      "rowId": "overview-heros-journey",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-eea21b8d",
+      "noteUid": "n_1cdd8748",
+      "rowId": "overview-heros-journey",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-18aa7870",
+      "noteUid": "n_79165dd6",
+      "rowId": "overview-heros-journey",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-24d8416c",
+      "noteUid": "n_1f492037",
+      "rowId": "overview-heros-journey",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-4e05fbdc",
+      "noteUid": "n_78a1de63",
+      "rowId": "overview-story-circle",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-7586b6df",
+      "noteUid": "n_a75fc363",
+      "rowId": "overview-story-circle",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-e78ab500",
+      "noteUid": "n_bf70b08b",
+      "rowId": "overview-story-circle",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-dc778e07",
+      "noteUid": "n_debaa66d",
+      "rowId": "overview-story-circle",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-79213789",
+      "noteUid": "n_42783857",
+      "rowId": "overview-save-the-cat",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-122425ef",
+      "noteUid": "n_b709ab3e",
+      "rowId": "overview-save-the-cat",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-73d0f962",
+      "noteUid": "n_7caa469d",
+      "rowId": "overview-save-the-cat",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-be4fa6c3",
+      "noteUid": "n_0ba48b28",
+      "rowId": "overview-save-the-cat",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-d8380384",
+      "noteUid": "n_9f886b3b",
+      "rowId": "overview-fichtean-curve",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-da9ff88d",
+      "noteUid": "n_3d56e900",
+      "rowId": "overview-fichtean-curve",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-6a6ee83a",
+      "noteUid": "n_306d0240",
+      "rowId": "overview-fichtean-curve",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-7c17d3f8",
+      "noteUid": "n_cee95355",
+      "rowId": "overview-fichtean-curve",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-c11df578",
+      "noteUid": "n_25410daa",
+      "rowId": "overview-romancing-the-beat",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-60679996",
+      "noteUid": "n_17afcf22",
+      "rowId": "overview-romancing-the-beat",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-542ad743",
+      "noteUid": "n_5f82a523",
+      "rowId": "overview-romancing-the-beat",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-078c8356",
+      "noteUid": "n_c5db8aaf",
+      "rowId": "overview-romancing-the-beat",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-2fc5900e",
+      "noteUid": "n_69d03c62",
+      "rowId": "overview-sleuths-journey",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-198d07e1",
+      "noteUid": "n_37c35799",
+      "rowId": "overview-sleuths-journey",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-f13f4277",
+      "noteUid": "n_d0a3b2b5",
+      "rowId": "overview-sleuths-journey",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-f0fc90a9",
+      "noteUid": "n_791dd654",
+      "rowId": "overview-sleuths-journey",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-16a29ef6",
+      "noteUid": "n_97ccc5ad",
+      "rowId": "overview-kishotenketsu",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-9befcd06",
+      "noteUid": "n_d55af3e5",
+      "rowId": "overview-kishotenketsu",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-18fb2ba0",
+      "noteUid": "n_44e7e7d7",
+      "rowId": "overview-kishotenketsu",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-cad14d93",
+      "noteUid": "n_4b5ccf85",
+      "rowId": "overview-kishotenketsu",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-537250fd",
+      "noteUid": "n_92d2d929",
+      "rowId": "overview-freytag",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-c9c3f17e",
+      "noteUid": "n_0de401aa",
+      "rowId": "overview-freytag",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-cafd7d78",
+      "noteUid": "n_e5292c78",
+      "rowId": "overview-freytag",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-8ed8110b",
+      "noteUid": "n_054c6d30",
+      "rowId": "overview-freytag",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-b89cec35",
+      "noteUid": "n_8d725b28",
+      "rowId": "overview-weiland",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-988482bc",
+      "noteUid": "n_8ca3f88a",
+      "rowId": "overview-weiland",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-99c1e2de",
+      "noteUid": "n_ee260d88",
+      "rowId": "overview-weiland",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-9debe398",
+      "noteUid": "n_5d5db04e",
+      "rowId": "overview-weiland",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-7a8f1d84",
+      "noteUid": "n_41210c64",
+      "rowId": "overview-heroines-journey",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-a8fea65b",
+      "noteUid": "n_3e5c623b",
+      "rowId": "overview-heroines-journey",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-0c70d0a3",
+      "noteUid": "n_4a8d00ef",
+      "rowId": "overview-heroines-journey",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-fd952470",
+      "noteUid": "n_71fca30a",
+      "rowId": "overview-heroines-journey",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-230ad7e0",
+      "noteUid": "n_8813f74a",
+      "rowId": "overview-hauge",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-cdc6c411",
+      "noteUid": "n_b18cf0eb",
+      "rowId": "overview-hauge",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-95771524",
+      "noteUid": "n_646cc8ea",
+      "rowId": "overview-hauge",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-bae470f4",
+      "noteUid": "n_5590f4dd",
+      "rowId": "overview-hauge",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-5325b7ad",
+      "noteUid": "n_a3056c81",
+      "rowId": "overview-story-spine",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-724dc918",
+      "noteUid": "n_2fce1ea4",
+      "rowId": "overview-story-spine",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-366478bc",
+      "noteUid": "n_6fc25094",
+      "rowId": "overview-story-spine",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-19ee3b91",
+      "noteUid": "n_bb39f5ef",
+      "rowId": "overview-story-spine",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-02bb5ca9",
+      "noteUid": "n_908843c7",
+      "rowId": "overview-character-arcs",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-0f1d9c43",
+      "noteUid": "n_e4ad50e8",
+      "rowId": "overview-character-arcs",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-76b8b60b",
+      "noteUid": "n_f7d42b5e",
+      "rowId": "overview-character-arcs",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-7274e911",
+      "noteUid": "n_7ec753be",
+      "rowId": "overview-character-arcs",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-f9d2d091",
+      "noteUid": "n_a2adb0b8",
+      "rowId": "overview-campbell",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-83c208c4",
+      "noteUid": "n_789bb3b1",
+      "rowId": "overview-campbell",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-2b82427a",
+      "noteUid": "n_454276ab",
+      "rowId": "overview-campbell",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-dfb399a6",
+      "noteUid": "n_9c392138",
+      "rowId": "overview-campbell",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-182f4847",
+      "noteUid": "n_977da2d0",
+      "rowId": "overview-watts",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-17b2a05d",
+      "noteUid": "n_f108acb7",
+      "rowId": "overview-watts",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-d075e87d",
+      "noteUid": "n_f21db541",
+      "rowId": "overview-watts",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-d7360edc",
+      "noteUid": "n_b6815e55",
+      "rowId": "overview-watts",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-29f3838d",
+      "noteUid": "n_c4468761",
+      "rowId": "overview-brooks",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-9302382e",
+      "noteUid": "n_4e3d7420",
+      "rowId": "overview-brooks",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-ffcb835c",
+      "noteUid": "n_d33e4ee3",
+      "rowId": "overview-brooks",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-e9e0d3cc",
+      "noteUid": "n_7323d566",
+      "rowId": "overview-brooks",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-7e364f8c",
+      "noteUid": "n_8e4b3d4a",
+      "rowId": "overview-jo-ha-kyu",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-24abc297",
+      "noteUid": "n_5631c684",
+      "rowId": "overview-jo-ha-kyu",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-29d5dcbc",
+      "noteUid": "n_7d223092",
+      "rowId": "overview-jo-ha-kyu",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-c0e98630",
+      "noteUid": "n_7a61437d",
+      "rowId": "overview-jo-ha-kyu",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-f1bfc091",
+      "noteUid": "n_a4d227f7",
+      "rowId": "overview-lester-dent",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-fab73d6f",
+      "noteUid": "n_aef482e8",
+      "rowId": "overview-lester-dent",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-35a41d98",
+      "noteUid": "n_0ea9b680",
+      "rowId": "overview-lester-dent",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-35f0c6e8",
+      "noteUid": "n_52be152b",
+      "rowId": "overview-lester-dent",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-6ed311fc",
+      "noteUid": "n_b7471cc1",
+      "rowId": "overview-truby",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-24dfc5e6",
+      "noteUid": "n_39dda017",
+      "rowId": "overview-truby",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-0d0ae759",
+      "noteUid": "n_e69f3c16",
+      "rowId": "overview-truby",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-dce12ce0",
+      "noteUid": "n_38db35a8",
+      "rowId": "overview-truby",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    },
+    {
+      "id": "card-8e779e5d",
+      "noteUid": "n_b3a115e2",
+      "rowId": "overview-twenty-seven-chapter",
+      "colStart": "what-it-is",
+      "colEnd": "what-it-is"
+    },
+    {
+      "id": "card-ff2f4320",
+      "noteUid": "n_2353ca67",
+      "rowId": "overview-twenty-seven-chapter",
+      "colStart": "when-to-use-it",
+      "colEnd": "when-to-use-it"
+    },
+    {
+      "id": "card-0d31be86",
+      "noteUid": "n_0a1457ec",
+      "rowId": "overview-twenty-seven-chapter",
+      "colStart": "shape",
+      "colEnd": "shape"
+    },
+    {
+      "id": "card-86c850d7",
+      "noteUid": "n_5db172ef",
+      "rowId": "overview-twenty-seven-chapter",
+      "colStart": "watch-out-for",
+      "colEnd": "watch-out-for"
+    }
+  ],
+  "hiddenRows": [],
+  "hiddenCols": [],
+  "presets": [],
+  "colOrder": [],
+  "collapsedRowGroups": [],
+  "collapsedColGroups": [],
+  "zoom": 1,
+  "views": [],
+  "members": [
+    "overview-three-act",
+    "overview-seven-point",
+    "overview-heros-journey",
+    "overview-story-circle",
+    "overview-save-the-cat",
+    "overview-fichtean-curve",
+    "overview-romancing-the-beat",
+    "overview-sleuths-journey",
+    "overview-kishotenketsu",
+    "overview-freytag",
+    "overview-weiland",
+    "overview-heroines-journey",
+    "overview-hauge",
+    "overview-story-spine",
+    "overview-character-arcs",
+    "overview-campbell",
+    "overview-watts",
+    "overview-brooks",
+    "overview-jo-ha-kyu",
+    "overview-lester-dent",
+    "overview-truby",
+    "overview-twenty-seven-chapter"
+  ],
+  "rowOrder": [
+    "overview-three-act",
+    "overview-seven-point",
+    "overview-freytag",
+    "overview-weiland",
+    "overview-watts",
+    "overview-heros-journey",
+    "overview-story-circle",
+    "overview-heroines-journey",
+    "overview-campbell",
+    "overview-save-the-cat",
+    "overview-fichtean-curve",
+    "overview-hauge",
+    "overview-brooks",
+    "overview-romancing-the-beat",
+    "overview-sleuths-journey",
+    "overview-kishotenketsu",
+    "overview-jo-ha-kyu",
+    "overview-story-spine",
+    "overview-lester-dent",
+    "overview-character-arcs",
+    "overview-truby",
+    "overview-twenty-seven-chapter"
+  ],
+  "rowGroupOrder": [
+    "Classic shapes",
+    "Journeys",
+    "Pace and tension",
+    "Genre",
+    "Beyond conflict",
+    "Short fiction",
+    "Character arcs",
+    "27 chapters"
+  ],
+  "rowGroups": {
+    "overview-three-act": "Classic shapes",
+    "overview-seven-point": "Classic shapes",
+    "overview-heros-journey": "Journeys",
+    "overview-story-circle": "Journeys",
+    "overview-save-the-cat": "Pace and tension",
+    "overview-fichtean-curve": "Pace and tension",
+    "overview-romancing-the-beat": "Genre",
+    "overview-sleuths-journey": "Genre",
+    "overview-kishotenketsu": "Beyond conflict",
+    "overview-freytag": "Classic shapes",
+    "overview-weiland": "Classic shapes",
+    "overview-heroines-journey": "Journeys",
+    "overview-hauge": "Pace and tension",
+    "overview-story-spine": "Short fiction",
+    "overview-character-arcs": "Character arcs",
+    "overview-campbell": "Journeys",
+    "overview-watts": "Classic shapes",
+    "overview-brooks": "Pace and tension",
+    "overview-jo-ha-kyu": "Beyond conflict",
+    "overview-lester-dent": "Short fiction",
+    "overview-truby": "Character arcs",
+    "overview-twenty-seven-chapter": "27 chapters"
+  }
+}

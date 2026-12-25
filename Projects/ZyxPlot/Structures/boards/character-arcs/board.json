@@ -1,0 +1,380 @@
+{
+  "id": "character-arcs",
+  "name": "Character arcs",
+  "description": "How the protagonist changes, or holds firm, across the book: a row to plan beside any plot structure.",
+  "cards": [
+    {
+      "id": "card-017b2b49",
+      "noteUid": "n_d1f90f45",
+      "rowId": "character-arcs-positive",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-02"
+    },
+    {
+      "id": "card-38c89f36",
+      "noteUid": "n_a560e33e",
+      "rowId": "character-arcs-positive",
+      "colStart": "chapter-03",
+      "colEnd": "chapter-03"
+    },
+    {
+      "id": "card-7aa6e27c",
+      "noteUid": "n_27d0d2e4",
+      "rowId": "character-arcs-positive",
+      "colStart": "chapter-05",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-2d94dcb9",
+      "noteUid": "n_cca1a221",
+      "rowId": "character-arcs-positive",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-da8ebb2f",
+      "noteUid": "n_8ee1f539",
+      "rowId": "character-arcs-positive",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-11"
+    },
+    {
+      "id": "card-69ca3062",
+      "noteUid": "n_b865ce29",
+      "rowId": "character-arcs-positive",
+      "colStart": "chapter-12",
+      "colEnd": "chapter-14"
+    },
+    {
+      "id": "card-ff7afb4c",
+      "noteUid": "n_66962068",
+      "rowId": "character-arcs-positive",
+      "colStart": "chapter-15",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-65882270",
+      "noteUid": "n_2487a430",
+      "rowId": "character-arcs-positive",
+      "colStart": "chapter-17",
+      "colEnd": "chapter-19"
+    },
+    {
+      "id": "card-2edccd1c",
+      "noteUid": "n_6380afa9",
+      "rowId": "character-arcs-positive",
+      "colStart": "chapter-20",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-e2a4d0e8",
+      "noteUid": "n_9c32b782",
+      "rowId": "character-arcs-negative",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-02"
+    },
+    {
+      "id": "card-e9e80477",
+      "noteUid": "n_8a8c1d0c",
+      "rowId": "character-arcs-negative",
+      "colStart": "chapter-03",
+      "colEnd": "chapter-03"
+    },
+    {
+      "id": "card-d4e8c99e",
+      "noteUid": "n_fa51a155",
+      "rowId": "character-arcs-negative",
+      "colStart": "chapter-05",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-ba0e7b36",
+      "noteUid": "n_6e2cceaa",
+      "rowId": "character-arcs-negative",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-5af1affc",
+      "noteUid": "n_b72fe1f3",
+      "rowId": "character-arcs-negative",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-11"
+    },
+    {
+      "id": "card-4e9e6656",
+      "noteUid": "n_091bdff7",
+      "rowId": "character-arcs-negative",
+      "colStart": "chapter-12",
+      "colEnd": "chapter-14"
+    },
+    {
+      "id": "card-7eeb1a3b",
+      "noteUid": "n_01b86d90",
+      "rowId": "character-arcs-negative",
+      "colStart": "chapter-15",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-df3cc4c6",
+      "noteUid": "n_660f0127",
+      "rowId": "character-arcs-negative",
+      "colStart": "chapter-17",
+      "colEnd": "chapter-19"
+    },
+    {
+      "id": "card-392c2dc3",
+      "noteUid": "n_84d031fd",
+      "rowId": "character-arcs-negative",
+      "colStart": "chapter-20",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-e1c36b91",
+      "noteUid": "n_eb9272fb",
+      "rowId": "character-arcs-flat",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-02"
+    },
+    {
+      "id": "card-f9355431",
+      "noteUid": "n_ff28550f",
+      "rowId": "character-arcs-flat",
+      "colStart": "chapter-03",
+      "colEnd": "chapter-03"
+    },
+    {
+      "id": "card-bb1c21dd",
+      "noteUid": "n_8282c54f",
+      "rowId": "character-arcs-flat",
+      "colStart": "chapter-05",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-b5bee479",
+      "noteUid": "n_8a114f1b",
+      "rowId": "character-arcs-flat",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-ae53c142",
+      "noteUid": "n_354acab1",
+      "rowId": "character-arcs-flat",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-11"
+    },
+    {
+      "id": "card-ca9acf06",
+      "noteUid": "n_a058b34f",
+      "rowId": "character-arcs-flat",
+      "colStart": "chapter-12",
+      "colEnd": "chapter-14"
+    },
+    {
+      "id": "card-b672cfa6",
+      "noteUid": "n_0a2db251",
+      "rowId": "character-arcs-flat",
+      "colStart": "chapter-15",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-6ffe6ea0",
+      "noteUid": "n_fbb110e1",
+      "rowId": "character-arcs-flat",
+      "colStart": "chapter-17",
+      "colEnd": "chapter-19"
+    },
+    {
+      "id": "card-46ecf3b8",
+      "noteUid": "n_6769dfc2",
+      "rowId": "character-arcs-flat",
+      "colStart": "chapter-20",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-93cb24ee",
+      "noteUid": "n_84379dfe",
+      "rowId": "truby-beats",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-01"
+    },
+    {
+      "id": "card-fae768e0",
+      "noteUid": "n_0243150a",
+      "rowId": "truby-beats",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-01"
+    },
+    {
+      "id": "card-9e8449a2",
+      "noteUid": "n_1a42c8ef",
+      "rowId": "truby-beats",
+      "colStart": "chapter-02",
+      "colEnd": "chapter-02"
+    },
+    {
+      "id": "card-37706de9",
+      "noteUid": "n_5d6648d0",
+      "rowId": "truby-beats",
+      "colStart": "chapter-03",
+      "colEnd": "chapter-03"
+    },
+    {
+      "id": "card-af96e03e",
+      "noteUid": "n_c2dffdb2",
+      "rowId": "truby-beats",
+      "colStart": "chapter-04",
+      "colEnd": "chapter-04"
+    },
+    {
+      "id": "card-76d2050c",
+      "noteUid": "n_4473ba4b",
+      "rowId": "truby-beats",
+      "colStart": "chapter-05",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-eb043370",
+      "noteUid": "n_c62ea33f",
+      "rowId": "truby-beats",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-06"
+    },
+    {
+      "id": "card-8a4f250d",
+      "noteUid": "n_0a238ec2",
+      "rowId": "truby-beats",
+      "colStart": "chapter-07",
+      "colEnd": "chapter-07"
+    },
+    {
+      "id": "card-61e0f393",
+      "noteUid": "n_ef48649b",
+      "rowId": "truby-beats",
+      "colStart": "chapter-08",
+      "colEnd": "chapter-08"
+    },
+    {
+      "id": "card-7b1a2e45",
+      "noteUid": "n_a2ae4c10",
+      "rowId": "truby-beats",
+      "colStart": "chapter-09",
+      "colEnd": "chapter-09"
+    },
+    {
+      "id": "card-d1c59f92",
+      "noteUid": "n_e9e6e882",
+      "rowId": "truby-beats",
+      "colStart": "chapter-10",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-c85bf883",
+      "noteUid": "n_2d95bd0b",
+      "rowId": "truby-beats",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-12"
+    },
+    {
+      "id": "card-7eda8894",
+      "noteUid": "n_cf04a594",
+      "rowId": "truby-beats",
+      "colStart": "chapter-13",
+      "colEnd": "chapter-13"
+    },
+    {
+      "id": "card-3a120cb6",
+      "noteUid": "n_40226ff0",
+      "rowId": "truby-beats",
+      "colStart": "chapter-14",
+      "colEnd": "chapter-14"
+    },
+    {
+      "id": "card-5bcfb3db",
+      "noteUid": "n_3fa5fba5",
+      "rowId": "truby-beats",
+      "colStart": "chapter-15",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-08d0d39a",
+      "noteUid": "n_e512c804",
+      "rowId": "truby-beats",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-16"
+    },
+    {
+      "id": "card-8cabbacb",
+      "noteUid": "n_d91fce3b",
+      "rowId": "truby-beats",
+      "colStart": "chapter-17",
+      "colEnd": "chapter-17"
+    },
+    {
+      "id": "card-396543b6",
+      "noteUid": "n_b2ee8297",
+      "rowId": "truby-beats",
+      "colStart": "chapter-17",
+      "colEnd": "chapter-17"
+    },
+    {
+      "id": "card-13d4db3b",
+      "noteUid": "n_8ac5fc87",
+      "rowId": "truby-beats",
+      "colStart": "chapter-18",
+      "colEnd": "chapter-18"
+    },
+    {
+      "id": "card-3c47196e",
+      "noteUid": "n_7542be73",
+      "rowId": "truby-beats",
+      "colStart": "chapter-19",
+      "colEnd": "chapter-19"
+    },
+    {
+      "id": "card-5edd7ad0",
+      "noteUid": "n_b8b5f89d",
+      "rowId": "truby-beats",
+      "colStart": "chapter-19",
+      "colEnd": "chapter-19"
+    },
+    {
+      "id": "card-f9327a81",
+      "noteUid": "n_b819150b",
+      "rowId": "truby-beats",
+      "colStart": "chapter-20",
+      "colEnd": "chapter-20"
+    }
+  ],
+  "hiddenRows": [],
+  "hiddenCols": [],
+  "presets": [],
+  "colOrder": [],
+  "collapsedRowGroups": [],
+  "collapsedColGroups": [],
+  "zoom": 1,
+  "views": [],
+  "members": [
+    "character-arcs-positive",
+    "character-arcs-negative",
+    "character-arcs-flat",
+    "truby-beats"
+  ],
+  "rowOrder": [
+    "character-arcs-positive",
+    "character-arcs-negative",
+    "character-arcs-flat",
+    "truby-beats"
+  ],
+  "rowGroupOrder": [
+    "Character arcs",
+    "Truby's 22 Steps"
+  ],
+  "rowGroups": {
+    "character-arcs-positive": "Character arcs",
+    "character-arcs-negative": "Character arcs",
+    "character-arcs-flat": "Character arcs",
+    "truby-beats": "Truby's 22 Steps"
+  }
+}

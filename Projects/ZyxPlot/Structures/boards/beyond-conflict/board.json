@@ -1,0 +1,80 @@
+{
+  "id": "beyond-conflict",
+  "name": "Beyond conflict",
+  "description": "Structures built on a turn rather than a conflict: literary and slice-of-life stories. Each act, stage and beat where it usually falls in a three-act book of 20 chapters.",
+  "cards": [
+    {
+      "id": "card-28043e44",
+      "noteUid": "n_e8dd565f",
+      "rowId": "kishotenketsu-beats",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-70b45c53",
+      "noteUid": "n_6e081db1",
+      "rowId": "kishotenketsu-beats",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-33a87b9a",
+      "noteUid": "n_136e251c",
+      "rowId": "kishotenketsu-beats",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-2db111ea",
+      "noteUid": "n_3b69649e",
+      "rowId": "kishotenketsu-beats",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-91d8588d",
+      "noteUid": "n_bf149d5d",
+      "rowId": "jo-ha-kyu-beats",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-3c47f214",
+      "noteUid": "n_2a8bddcb",
+      "rowId": "jo-ha-kyu-beats",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-81c871c0",
+      "noteUid": "n_019ba32c",
+      "rowId": "jo-ha-kyu-beats",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-20"
+    }
+  ],
+  "hiddenRows": [],
+  "hiddenCols": [],
+  "presets": [],
+  "colOrder": [],
+  "collapsedRowGroups": [],
+  "collapsedColGroups": [],
+  "zoom": 1,
+  "views": [],
+  "members": [
+    "kishotenketsu-beats",
+    "jo-ha-kyu-beats"
+  ],
+  "rowOrder": [
+    "kishotenketsu-beats",
+    "jo-ha-kyu-beats"
+  ],
+  "rowGroupOrder": [
+    "Kishōtenketsu",
+    "Jo-ha-kyū"
+  ],
+  "rowGroups": {
+    "kishotenketsu-beats": "Kishōtenketsu",
+    "jo-ha-kyu-beats": "Jo-ha-kyū"
+  }
+}

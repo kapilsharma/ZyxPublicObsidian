@@ -1,0 +1,422 @@
+{
+  "id": "pace",
+  "name": "Pace and tension",
+  "description": "Structures that time the story: commercial fiction, thrillers, screenplays. Each act, stage and beat where it usually falls in a three-act book of 20 chapters.",
+  "cards": [
+    {
+      "id": "card-0db128d2",
+      "noteUid": "n_01ce9856",
+      "rowId": "save-the-cat-acts",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-f55e8c5b",
+      "noteUid": "n_3495a9a5",
+      "rowId": "save-the-cat-acts",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-348573fc",
+      "noteUid": "n_47feb92e",
+      "rowId": "save-the-cat-acts",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-a6793a0b",
+      "noteUid": "n_4f97206c",
+      "rowId": "save-the-cat-acts",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-35d44352",
+      "noteUid": "n_5efa157b",
+      "rowId": "save-the-cat-beats",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-01"
+    },
+    {
+      "id": "card-69516b63",
+      "noteUid": "n_9bb50c85",
+      "rowId": "save-the-cat-beats",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-02"
+    },
+    {
+      "id": "card-04a8533f",
+      "noteUid": "n_670cf32b",
+      "rowId": "save-the-cat-beats",
+      "colStart": "chapter-02",
+      "colEnd": "chapter-02"
+    },
+    {
+      "id": "card-9e134430",
+      "noteUid": "n_9705635e",
+      "rowId": "save-the-cat-beats",
+      "colStart": "chapter-03",
+      "colEnd": "chapter-03"
+    },
+    {
+      "id": "card-1b7fd511",
+      "noteUid": "n_2200512e",
+      "rowId": "save-the-cat-beats",
+      "colStart": "chapter-03",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-ab898414",
+      "noteUid": "n_de7e2c54",
+      "rowId": "save-the-cat-beats",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-06"
+    },
+    {
+      "id": "card-65402828",
+      "noteUid": "n_8338295f",
+      "rowId": "save-the-cat-beats",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-06"
+    },
+    {
+      "id": "card-a19acf8e",
+      "noteUid": "n_99521c66",
+      "rowId": "save-the-cat-beats",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-e705b07a",
+      "noteUid": "n_d88eed10",
+      "rowId": "save-the-cat-beats",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-11"
+    },
+    {
+      "id": "card-644f4fab",
+      "noteUid": "n_474af946",
+      "rowId": "save-the-cat-beats",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-83c47266",
+      "noteUid": "n_23dfd444",
+      "rowId": "save-the-cat-beats",
+      "colStart": "chapter-15",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-b0c308e8",
+      "noteUid": "n_f76f547d",
+      "rowId": "save-the-cat-beats",
+      "colStart": "chapter-15",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-a0359855",
+      "noteUid": "n_2e8c06d3",
+      "rowId": "save-the-cat-beats",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-16"
+    },
+    {
+      "id": "card-8e70a7a1",
+      "noteUid": "n_04ef4665",
+      "rowId": "save-the-cat-beats",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-f21f12e4",
+      "noteUid": "n_b72344e0",
+      "rowId": "save-the-cat-beats",
+      "colStart": "chapter-20",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-2a69fe65",
+      "noteUid": "n_b3a61ad9",
+      "rowId": "fichtean-curve-acts",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-b79638e9",
+      "noteUid": "n_18fa29fe",
+      "rowId": "fichtean-curve-acts",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-18"
+    },
+    {
+      "id": "card-90e64c6c",
+      "noteUid": "n_957a57ef",
+      "rowId": "fichtean-curve-acts",
+      "colStart": "chapter-19",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-44312777",
+      "noteUid": "n_ce89ff09",
+      "rowId": "fichtean-curve-beats",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-01"
+    },
+    {
+      "id": "card-4f7e0924",
+      "noteUid": "n_99a91364",
+      "rowId": "fichtean-curve-beats",
+      "colStart": "chapter-04",
+      "colEnd": "chapter-04"
+    },
+    {
+      "id": "card-52630177",
+      "noteUid": "n_5662af9d",
+      "rowId": "fichtean-curve-beats",
+      "colStart": "chapter-07",
+      "colEnd": "chapter-07"
+    },
+    {
+      "id": "card-b28a2665",
+      "noteUid": "n_52787c7f",
+      "rowId": "fichtean-curve-beats",
+      "colStart": "chapter-10",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-8fdbff08",
+      "noteUid": "n_82c38f15",
+      "rowId": "fichtean-curve-beats",
+      "colStart": "chapter-13",
+      "colEnd": "chapter-13"
+    },
+    {
+      "id": "card-51d73bba",
+      "noteUid": "n_d1551742",
+      "rowId": "fichtean-curve-beats",
+      "colStart": "chapter-15",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-2611df2c",
+      "noteUid": "n_cbd8a540",
+      "rowId": "fichtean-curve-beats",
+      "colStart": "chapter-17",
+      "colEnd": "chapter-17"
+    },
+    {
+      "id": "card-693b067c",
+      "noteUid": "n_74ba3dba",
+      "rowId": "fichtean-curve-beats",
+      "colStart": "chapter-19",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-b763d58e",
+      "noteUid": "n_7da8ef87",
+      "rowId": "hauge-acts",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-02"
+    },
+    {
+      "id": "card-a2f0e208",
+      "noteUid": "n_a8c1e542",
+      "rowId": "hauge-acts",
+      "colStart": "chapter-03",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-18c46a62",
+      "noteUid": "n_a4c414de",
+      "rowId": "hauge-acts",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-5118e7ed",
+      "noteUid": "n_9b5f67ac",
+      "rowId": "hauge-acts",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-903d3257",
+      "noteUid": "n_8572314a",
+      "rowId": "hauge-acts",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-19"
+    },
+    {
+      "id": "card-5e74c940",
+      "noteUid": "n_662f8d68",
+      "rowId": "hauge-acts",
+      "colStart": "chapter-20",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-acd8f447",
+      "noteUid": "n_287b6a17",
+      "rowId": "hauge-beats",
+      "colStart": "chapter-02",
+      "colEnd": "chapter-02"
+    },
+    {
+      "id": "card-c44561ee",
+      "noteUid": "n_21cd2821",
+      "rowId": "hauge-beats",
+      "colStart": "chapter-05",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-3fc4dead",
+      "noteUid": "n_6fdde1a8",
+      "rowId": "hauge-beats",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-11"
+    },
+    {
+      "id": "card-4bc022cf",
+      "noteUid": "n_a1482059",
+      "rowId": "hauge-beats",
+      "colStart": "chapter-15",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-cd9e054b",
+      "noteUid": "n_909c38f6",
+      "rowId": "hauge-beats",
+      "colStart": "chapter-19",
+      "colEnd": "chapter-19"
+    },
+    {
+      "id": "card-0c365bb3",
+      "noteUid": "n_67272de3",
+      "rowId": "brooks-acts",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-ec583d8f",
+      "noteUid": "n_b1acecb5",
+      "rowId": "brooks-acts",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-95f9e7bb",
+      "noteUid": "n_e0aa48d5",
+      "rowId": "brooks-acts",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-0acfeaeb",
+      "noteUid": "n_4175980f",
+      "rowId": "brooks-acts",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-b1d5f0e6",
+      "noteUid": "n_296d2d15",
+      "rowId": "brooks-beats",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-01"
+    },
+    {
+      "id": "card-6211df46",
+      "noteUid": "n_346b82b2",
+      "rowId": "brooks-beats",
+      "colStart": "chapter-05",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-f5498928",
+      "noteUid": "n_c058d0ab",
+      "rowId": "brooks-beats",
+      "colStart": "chapter-08",
+      "colEnd": "chapter-08"
+    },
+    {
+      "id": "card-f435180a",
+      "noteUid": "n_bb7f2118",
+      "rowId": "brooks-beats",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-11"
+    },
+    {
+      "id": "card-fc98f48f",
+      "noteUid": "n_a4a66e9a",
+      "rowId": "brooks-beats",
+      "colStart": "chapter-13",
+      "colEnd": "chapter-13"
+    },
+    {
+      "id": "card-ddae3aff",
+      "noteUid": "n_e1bac0e0",
+      "rowId": "brooks-beats",
+      "colStart": "chapter-15",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-9e01dade",
+      "noteUid": "n_ff4cf5d6",
+      "rowId": "brooks-beats",
+      "colStart": "chapter-18",
+      "colEnd": "chapter-19"
+    },
+    {
+      "id": "card-d86e1eb6",
+      "noteUid": "n_360920e2",
+      "rowId": "brooks-beats",
+      "colStart": "chapter-20",
+      "colEnd": "chapter-20"
+    }
+  ],
+  "hiddenRows": [],
+  "hiddenCols": [],
+  "presets": [],
+  "members": [
+    "save-the-cat-acts",
+    "save-the-cat-beats",
+    "fichtean-curve-acts",
+    "fichtean-curve-beats",
+    "hauge-acts",
+    "hauge-beats",
+    "brooks-acts",
+    "brooks-beats"
+  ],
+  "rowOrder": [
+    "save-the-cat-acts",
+    "save-the-cat-beats",
+    "fichtean-curve-acts",
+    "fichtean-curve-beats",
+    "hauge-acts",
+    "hauge-beats",
+    "brooks-acts",
+    "brooks-beats"
+  ],
+  "rowGroupOrder": [
+    "Save the Cat",
+    "Fichtean Curve",
+    "Michael Hauge's Six Stages",
+    "Larry Brooks' Story Engineering"
+  ],
+  "colOrder": [],
+  "collapsedRowGroups": [],
+  "collapsedColGroups": [],
+  "zoom": 1,
+  "views": [],
+  "rowGroups": {
+    "save-the-cat-acts": "Save the Cat",
+    "save-the-cat-beats": "Save the Cat",
+    "fichtean-curve-acts": "Fichtean Curve",
+    "fichtean-curve-beats": "Fichtean Curve",
+    "hauge-acts": "Michael Hauge's Six Stages",
+    "hauge-beats": "Michael Hauge's Six Stages",
+    "brooks-acts": "Larry Brooks' Story Engineering",
+    "brooks-beats": "Larry Brooks' Story Engineering"
+  }
+}

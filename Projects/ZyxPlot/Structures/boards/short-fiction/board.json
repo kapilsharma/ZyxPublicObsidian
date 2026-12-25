@@ -1,0 +1,223 @@
+{
+  "id": "short-fiction",
+  "name": "Short fiction",
+  "description": "Structures for short stories, episodes and single scenes. The columns are still the 20 chapters of the other boards, so the shapes can be compared; read them as 20 parts of a short story.",
+  "cards": [
+    {
+      "id": "card-dcc2c388",
+      "noteUid": "n_9b17b0d4",
+      "rowId": "story-spine-beats",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-01"
+    },
+    {
+      "id": "card-d9dc51e9",
+      "noteUid": "n_7b2bb632",
+      "rowId": "story-spine-beats",
+      "colStart": "chapter-02",
+      "colEnd": "chapter-03"
+    },
+    {
+      "id": "card-3e6cd2fa",
+      "noteUid": "n_88c3048a",
+      "rowId": "story-spine-beats",
+      "colStart": "chapter-04",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-4b89c260",
+      "noteUid": "n_0949e865",
+      "rowId": "story-spine-beats",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-09"
+    },
+    {
+      "id": "card-331b531f",
+      "noteUid": "n_365505ac",
+      "rowId": "story-spine-beats",
+      "colStart": "chapter-10",
+      "colEnd": "chapter-12"
+    },
+    {
+      "id": "card-7ff6c01e",
+      "noteUid": "n_c5e40624",
+      "rowId": "story-spine-beats",
+      "colStart": "chapter-13",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-a39c5ab2",
+      "noteUid": "n_56a18f41",
+      "rowId": "story-spine-beats",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-18"
+    },
+    {
+      "id": "card-995d34e3",
+      "noteUid": "n_82062cfb",
+      "rowId": "story-spine-beats",
+      "colStart": "chapter-19",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-271af560",
+      "noteUid": "n_2983a536",
+      "rowId": "lester-dent-acts",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-b6bb22cd",
+      "noteUid": "n_029f14d1",
+      "rowId": "lester-dent-acts",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-445d287d",
+      "noteUid": "n_db8ad5e0",
+      "rowId": "lester-dent-acts",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-36638195",
+      "noteUid": "n_5b867bb1",
+      "rowId": "lester-dent-acts",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-8618a9e9",
+      "noteUid": "n_75644a1e",
+      "rowId": "lester-dent-beats",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-01"
+    },
+    {
+      "id": "card-af88e6bb",
+      "noteUid": "n_1460c58b",
+      "rowId": "lester-dent-beats",
+      "colStart": "chapter-02",
+      "colEnd": "chapter-02"
+    },
+    {
+      "id": "card-c74028d2",
+      "noteUid": "n_b9df8cb9",
+      "rowId": "lester-dent-beats",
+      "colStart": "chapter-03",
+      "colEnd": "chapter-03"
+    },
+    {
+      "id": "card-ca7776bf",
+      "noteUid": "n_4f24020d",
+      "rowId": "lester-dent-beats",
+      "colStart": "chapter-04",
+      "colEnd": "chapter-04"
+    },
+    {
+      "id": "card-f8d5ea60",
+      "noteUid": "n_517a4e4d",
+      "rowId": "lester-dent-beats",
+      "colStart": "chapter-05",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-6729b732",
+      "noteUid": "n_78dc059a",
+      "rowId": "lester-dent-beats",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-08"
+    },
+    {
+      "id": "card-296c1db8",
+      "noteUid": "n_326d59fb",
+      "rowId": "lester-dent-beats",
+      "colStart": "chapter-09",
+      "colEnd": "chapter-09"
+    },
+    {
+      "id": "card-5666101d",
+      "noteUid": "n_9766699d",
+      "rowId": "lester-dent-beats",
+      "colStart": "chapter-10",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-4a93731f",
+      "noteUid": "n_01ac7252",
+      "rowId": "lester-dent-beats",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-13"
+    },
+    {
+      "id": "card-2557942d",
+      "noteUid": "n_a394ebbf",
+      "rowId": "lester-dent-beats",
+      "colStart": "chapter-14",
+      "colEnd": "chapter-14"
+    },
+    {
+      "id": "card-921ff39a",
+      "noteUid": "n_a38cb739",
+      "rowId": "lester-dent-beats",
+      "colStart": "chapter-15",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-e5a8c37c",
+      "noteUid": "n_f3d3febb",
+      "rowId": "lester-dent-beats",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-17"
+    },
+    {
+      "id": "card-5f5352ca",
+      "noteUid": "n_73d98bc4",
+      "rowId": "lester-dent-beats",
+      "colStart": "chapter-18",
+      "colEnd": "chapter-18"
+    },
+    {
+      "id": "card-0a141f50",
+      "noteUid": "n_c3d2046a",
+      "rowId": "lester-dent-beats",
+      "colStart": "chapter-19",
+      "colEnd": "chapter-19"
+    },
+    {
+      "id": "card-2c6b1208",
+      "noteUid": "n_12278893",
+      "rowId": "lester-dent-beats",
+      "colStart": "chapter-20",
+      "colEnd": "chapter-20"
+    }
+  ],
+  "hiddenRows": [],
+  "hiddenCols": [],
+  "presets": [],
+  "colOrder": [],
+  "collapsedRowGroups": [],
+  "collapsedColGroups": [],
+  "zoom": 1,
+  "views": [],
+  "members": [
+    "story-spine-beats",
+    "lester-dent-acts",
+    "lester-dent-beats"
+  ],
+  "rowOrder": [
+    "story-spine-beats",
+    "lester-dent-acts",
+    "lester-dent-beats"
+  ],
+  "rowGroupOrder": [
+    "Story Spine",
+    "Lester Dent's Master Plot"
+  ],
+  "rowGroups": {
+    "story-spine-beats": "Story Spine",
+    "lester-dent-acts": "Lester Dent's Master Plot",
+    "lester-dent-beats": "Lester Dent's Master Plot"
+  }
+}

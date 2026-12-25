@@ -1,0 +1,338 @@
+{
+  "id": "genre",
+  "name": "Genre",
+  "description": "Structures made for one genre: romance and mystery. Each act, stage and beat where it usually falls in a three-act book of 20 chapters.",
+  "cards": [
+    {
+      "id": "card-41e53aa3",
+      "noteUid": "n_c4fb802d",
+      "rowId": "romancing-the-beat-acts",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-65cd4fcc",
+      "noteUid": "n_4bb1c6ab",
+      "rowId": "romancing-the-beat-acts",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-800203a6",
+      "noteUid": "n_c7aa5771",
+      "rowId": "romancing-the-beat-acts",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-fdb6ddc5",
+      "noteUid": "n_b1a4c772",
+      "rowId": "romancing-the-beat-acts",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-cbf52daf",
+      "noteUid": "n_e8be31a6",
+      "rowId": "romancing-the-beat-beats",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-02"
+    },
+    {
+      "id": "card-5380d17b",
+      "noteUid": "n_32cee7d8",
+      "rowId": "romancing-the-beat-beats",
+      "colStart": "chapter-03",
+      "colEnd": "chapter-03"
+    },
+    {
+      "id": "card-be3af89f",
+      "noteUid": "n_d9485af6",
+      "rowId": "romancing-the-beat-beats",
+      "colStart": "chapter-04",
+      "colEnd": "chapter-04"
+    },
+    {
+      "id": "card-cff93a6f",
+      "noteUid": "n_e4d08071",
+      "rowId": "romancing-the-beat-beats",
+      "colStart": "chapter-05",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-7ed78779",
+      "noteUid": "n_c23b5469",
+      "rowId": "romancing-the-beat-beats",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-06"
+    },
+    {
+      "id": "card-d071d3ba",
+      "noteUid": "n_aedb74c9",
+      "rowId": "romancing-the-beat-beats",
+      "colStart": "chapter-07",
+      "colEnd": "chapter-07"
+    },
+    {
+      "id": "card-6bbd1660",
+      "noteUid": "n_4239e6c8",
+      "rowId": "romancing-the-beat-beats",
+      "colStart": "chapter-08",
+      "colEnd": "chapter-08"
+    },
+    {
+      "id": "card-999ce601",
+      "noteUid": "n_8efea4ab",
+      "rowId": "romancing-the-beat-beats",
+      "colStart": "chapter-09",
+      "colEnd": "chapter-09"
+    },
+    {
+      "id": "card-f5361551",
+      "noteUid": "n_b2d09184",
+      "rowId": "romancing-the-beat-beats",
+      "colStart": "chapter-10",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-125946a9",
+      "noteUid": "n_6740f3ed",
+      "rowId": "romancing-the-beat-beats",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-11"
+    },
+    {
+      "id": "card-2eea4f3d",
+      "noteUid": "n_561af7bb",
+      "rowId": "romancing-the-beat-beats",
+      "colStart": "chapter-12",
+      "colEnd": "chapter-12"
+    },
+    {
+      "id": "card-5af0178b",
+      "noteUid": "n_eb175b13",
+      "rowId": "romancing-the-beat-beats",
+      "colStart": "chapter-13",
+      "colEnd": "chapter-13"
+    },
+    {
+      "id": "card-de846258",
+      "noteUid": "n_b75f1aac",
+      "rowId": "romancing-the-beat-beats",
+      "colStart": "chapter-14",
+      "colEnd": "chapter-14"
+    },
+    {
+      "id": "card-8ced07cb",
+      "noteUid": "n_0cdb038e",
+      "rowId": "romancing-the-beat-beats",
+      "colStart": "chapter-15",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-ed9d5121",
+      "noteUid": "n_7a3ffed9",
+      "rowId": "romancing-the-beat-beats",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-16"
+    },
+    {
+      "id": "card-df7f6b52",
+      "noteUid": "n_a7c62f76",
+      "rowId": "romancing-the-beat-beats",
+      "colStart": "chapter-17",
+      "colEnd": "chapter-17"
+    },
+    {
+      "id": "card-be75b336",
+      "noteUid": "n_1fa031f3",
+      "rowId": "romancing-the-beat-beats",
+      "colStart": "chapter-18",
+      "colEnd": "chapter-18"
+    },
+    {
+      "id": "card-46af971e",
+      "noteUid": "n_cbd64476",
+      "rowId": "romancing-the-beat-beats",
+      "colStart": "chapter-19",
+      "colEnd": "chapter-19"
+    },
+    {
+      "id": "card-9c927eec",
+      "noteUid": "n_e6188c80",
+      "rowId": "romancing-the-beat-beats",
+      "colStart": "chapter-20",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-1ea8b776",
+      "noteUid": "n_59807b2f",
+      "rowId": "sleuths-journey-acts",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-a14fbff7",
+      "noteUid": "n_c8841013",
+      "rowId": "sleuths-journey-acts",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-9423f2cf",
+      "noteUid": "n_4ddb2791",
+      "rowId": "sleuths-journey-acts",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-a5aa329c",
+      "noteUid": "n_552b4f52",
+      "rowId": "sleuths-journey-beats",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-01"
+    },
+    {
+      "id": "card-90a5560f",
+      "noteUid": "n_c6e1ef9d",
+      "rowId": "sleuths-journey-beats",
+      "colStart": "chapter-02",
+      "colEnd": "chapter-02"
+    },
+    {
+      "id": "card-610b5fbe",
+      "noteUid": "n_3198491f",
+      "rowId": "sleuths-journey-beats",
+      "colStart": "chapter-03",
+      "colEnd": "chapter-03"
+    },
+    {
+      "id": "card-db378ede",
+      "noteUid": "n_91dcb58b",
+      "rowId": "sleuths-journey-beats",
+      "colStart": "chapter-04",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-02fe289f",
+      "noteUid": "n_a83104e5",
+      "rowId": "sleuths-journey-beats",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-06"
+    },
+    {
+      "id": "card-ea558edd",
+      "noteUid": "n_25ad3143",
+      "rowId": "sleuths-journey-beats",
+      "colStart": "chapter-07",
+      "colEnd": "chapter-07"
+    },
+    {
+      "id": "card-a10d861c",
+      "noteUid": "n_135c69f0",
+      "rowId": "sleuths-journey-beats",
+      "colStart": "chapter-08",
+      "colEnd": "chapter-08"
+    },
+    {
+      "id": "card-ca785e05",
+      "noteUid": "n_4f4db415",
+      "rowId": "sleuths-journey-beats",
+      "colStart": "chapter-09",
+      "colEnd": "chapter-09"
+    },
+    {
+      "id": "card-54ffdbe9",
+      "noteUid": "n_1ca7d619",
+      "rowId": "sleuths-journey-beats",
+      "colStart": "chapter-10",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-9ed3825b",
+      "noteUid": "n_ad392cae",
+      "rowId": "sleuths-journey-beats",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-11"
+    },
+    {
+      "id": "card-b459ab21",
+      "noteUid": "n_678b980f",
+      "rowId": "sleuths-journey-beats",
+      "colStart": "chapter-12",
+      "colEnd": "chapter-12"
+    },
+    {
+      "id": "card-4cda43db",
+      "noteUid": "n_3a985151",
+      "rowId": "sleuths-journey-beats",
+      "colStart": "chapter-13",
+      "colEnd": "chapter-13"
+    },
+    {
+      "id": "card-b9869510",
+      "noteUid": "n_9a4e826c",
+      "rowId": "sleuths-journey-beats",
+      "colStart": "chapter-14",
+      "colEnd": "chapter-14"
+    },
+    {
+      "id": "card-d7195580",
+      "noteUid": "n_24f98133",
+      "rowId": "sleuths-journey-beats",
+      "colStart": "chapter-15",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-24b6f659",
+      "noteUid": "n_1cf722f4",
+      "rowId": "sleuths-journey-beats",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-16"
+    },
+    {
+      "id": "card-f3dbdf1d",
+      "noteUid": "n_852f596b",
+      "rowId": "sleuths-journey-beats",
+      "colStart": "chapter-17",
+      "colEnd": "chapter-19"
+    },
+    {
+      "id": "card-4171492d",
+      "noteUid": "n_d1f3246a",
+      "rowId": "sleuths-journey-beats",
+      "colStart": "chapter-20",
+      "colEnd": "chapter-20"
+    }
+  ],
+  "hiddenRows": [],
+  "hiddenCols": [],
+  "presets": [],
+  "colOrder": [],
+  "collapsedRowGroups": [],
+  "collapsedColGroups": [],
+  "zoom": 1,
+  "views": [],
+  "members": [
+    "romancing-the-beat-acts",
+    "romancing-the-beat-beats",
+    "sleuths-journey-acts",
+    "sleuths-journey-beats"
+  ],
+  "rowOrder": [
+    "romancing-the-beat-acts",
+    "romancing-the-beat-beats",
+    "sleuths-journey-acts",
+    "sleuths-journey-beats"
+  ],
+  "rowGroupOrder": [
+    "Romancing the Beat",
+    "Sleuth's Journey"
+  ],
+  "rowGroups": {
+    "romancing-the-beat-acts": "Romancing the Beat",
+    "romancing-the-beat-beats": "Romancing the Beat",
+    "sleuths-journey-acts": "Sleuth's Journey",
+    "sleuths-journey-beats": "Sleuth's Journey"
+  }
+}

@@ -22,19 +22,6 @@
             }
           },
           {
-            "id": "035d81d3e57a7a76",
-            "type": "leaf",
-            "state": {
-              "type": "zyx-plot-board",
-              "state": {
-                "root": "Projects/ZyxPlot/Zyx Stories",
-                "boardId": "main"
-              },
-              "icon": "layout-grid",
-              "title": "Zyx Stories — board"
-            }
-          },
-          {
             "id": "4dcacde8c20dbcb4",
             "type": "leaf",
             "state": {
@@ -42,14 +29,53 @@
               "state": {
                 "file": "WorldBuilding/Thettana/Thettana.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Thettana"
             }
+          },
+          {
+            "id": "2129d0e726dddee5",
+            "type": "leaf",
+            "state": {
+              "type": "zyx-plot-board",
+              "state": {
+                "root": "Projects/ZyxPlot/Structures",
+                "boardId": "overview"
+              },
+              "icon": "layout-grid",
+              "title": "Structures — board"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
+      },
+      {
+        "id": "4f7e1ca5058d9e83",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "68a6ccc93742759c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Projects/ZyxPlot/Structures/boards/overview/notes/seven-point-when-to-use-it.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "seven-point-when-to-use-it"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -217,42 +243,42 @@
       "zyx-plot:Zyx Plot: open project": false
     }
   },
-  "active": "035d81d3e57a7a76",
+  "active": "68a6ccc93742759c",
   "lastOpenFiles": [
-    "Projects/ZyxPlot/Zyx Stories.zyxp",
     "WorldBuilding/Thettana/Thettana.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/main/notes/376-640-bc.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/thettana/notes/she-first-find-the-issue-stars-will-collide.md",
-    "Projects/ZyxPlot/Zyx Stories/places/senkor-s-office.md",
-    "Projects/ZyxPlot/Zyx Stories/places/office.md",
-    "Projects/ZyxPlot/Zyx Stories/places/library.md",
-    "Projects/ZyxPlot/Zyx Stories/places/instrument-room.md",
-    "Projects/ZyxPlot/Zyx Stories/places/home.md",
-    "Projects/ZyxPlot/Zyx Stories/places",
-    "Home.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/main/notes/book-1.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/main/notes/manuscript-book-1.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/main/notes/act-1-short-stories.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/main/notes/manuscript-act-1-short-stories.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/main/notes/dragons-reached-thettana-1-vc.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/main/notes/manuscript-reached-thettana-vc-1.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/main/notes/210-110-bc.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/main/notes/1.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/main/notes/8327-5.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/thettana/notes/manuscript-the-last-calculation.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/thettana/notes/prepared-dinner-codex-is-reality.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/thettana/notes/manuscript-legacy-technology.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/thettana/notes/manuscript-the-leak.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/thettana/notes/manuscript-warning.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/thettana/notes/manuscript-myth.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/thettana/notes/manuscript-promotion.md",
-    "Projects/ZyxPlot/Zyx Stories/calendars.json",
-    "WorldBuilding/Thettana",
-    "WorldBuilding",
-    "Projects/ZyxPlot/Zyx Stories/boards/thettana/board.json",
-    "Projects/ZyxPlot/Zyx Stories/boards/thettana/notes",
-    "Projects/ZyxPlot/Zyx Stories/boards/thettana/colgroups",
-    "Projects/ZyxPlot/Zyx Stories/boards/thettana/timeline",
-    "Projects/ZyxPlot/Zyx Stories/boards/thettana"
+    "Projects/ZyxPlot/Structures.zyxp",
+    "Projects/ZyxPlot/Structures/boards/overview/notes/twenty-seven-chapter-shape.md",
+    "Projects/ZyxPlot/Structures/boards/overview/notes/twenty-seven-chapter-when-to-use-it.md",
+    "Projects/ZyxPlot/Structures/boards/overview/notes/twenty-seven-chapter-what-it-is.md",
+    "Projects/ZyxPlot/Structures/characters/twenty-seven-chapter-acts.md",
+    "Projects/ZyxPlot/Structures/boards/pace/notes/save-the-cat-b-story.md",
+    "Projects/ZyxPlot/Structures/boards/pace/notes/save-the-cat-theme-stated.md",
+    "Projects/ZyxPlot/Structures/boards/overview/notes/campbell-watch-out-for.md",
+    "Projects/ZyxPlot/Structures/boards/overview/notes/campbell-shape.md",
+    "Projects/ZyxPlot/Structures/boards/overview/notes/campbell-when-to-use-it.md",
+    "Projects/ZyxPlot/Structures/boards/overview/notes/campbell-what-it-is.md",
+    "Projects/ZyxPlot/Structures/characters/overview-campbell.md",
+    "Projects/ZyxPlot/Structures/boards/twenty-seven/colgroups/act-3.md",
+    "Projects/ZyxPlot/Structures/boards/twenty-seven/colgroups/act-2.md",
+    "Projects/ZyxPlot/Structures/boards/twenty-seven/colgroups/act-1.md",
+    "Projects/ZyxPlot/Structures/boards/twenty-seven/timeline/chapter-27.md",
+    "Projects/ZyxPlot/Structures/boards/twenty-seven/timeline/chapter-26.md",
+    "Projects/ZyxPlot/Structures/boards/twenty-seven/timeline/chapter-25.md",
+    "Projects/ZyxPlot/Structures/boards/twenty-seven/timeline/chapter-24.md",
+    "Projects/ZyxPlot/Structures/boards/twenty-seven/timeline/chapter-23.md",
+    "Projects/ZyxPlot/Structures/boards/twenty-seven/timeline/chapter-22.md",
+    "Projects/ZyxPlot/Structures/boards/twenty-seven/timeline/chapter-21.md",
+    "Projects/ZyxPlot/Structures/boards/twenty-seven/timeline/chapter-20.md",
+    "Projects/ZyxPlot/Structures/boards/twenty-seven/timeline/chapter-19.md",
+    "Projects/ZyxPlot/Structures/boards/twenty-seven/timeline/chapter-16.md",
+    "Projects/ZyxPlot/Structures/boards/twenty-seven/timeline",
+    "Projects/ZyxPlot/Structures/boards/twenty-seven/colgroups",
+    "Projects/ZyxPlot/Structures/boards/twenty-seven/notes",
+    "Projects/ZyxPlot/Structures/boards/twenty-seven/board.json",
+    "Projects/ZyxPlot/Structures/boards/twenty-seven",
+    "Projects/ZyxPlot/Structures/boards/character-arcs/timeline",
+    "Projects/ZyxPlot/Structures/boards/character-arcs/notes",
+    "Projects/ZyxPlot/Structures/boards/character-arcs/colgroups",
+    "Projects/ZyxPlot/Structures/boards/character-arcs/board.json"
   ]
 }

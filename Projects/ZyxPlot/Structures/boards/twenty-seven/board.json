@@ -1,0 +1,240 @@
+{
+  "id": "twenty-seven",
+  "name": "27-Chapter Method",
+  "description": "The 3 Act, 9 Block, 27 Chapter method, popularised by Kat O'Keeffe, on a board of its own: 27 chapters in three equal acts.",
+  "cards": [
+    {
+      "id": "card-b6ea90ae",
+      "noteUid": "n_820b5a07",
+      "rowId": "twenty-seven-chapter-acts",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-09"
+    },
+    {
+      "id": "card-3044cacb",
+      "noteUid": "n_dc8419d6",
+      "rowId": "twenty-seven-chapter-acts",
+      "colStart": "chapter-10",
+      "colEnd": "chapter-18"
+    },
+    {
+      "id": "card-e47f304c",
+      "noteUid": "n_4fdf103e",
+      "rowId": "twenty-seven-chapter-acts",
+      "colStart": "chapter-19",
+      "colEnd": "chapter-27"
+    },
+    {
+      "id": "card-9926527d",
+      "noteUid": "n_f8b561ea",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-01"
+    },
+    {
+      "id": "card-5e28dbc1",
+      "noteUid": "n_b081e559",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-02",
+      "colEnd": "chapter-02"
+    },
+    {
+      "id": "card-249904c0",
+      "noteUid": "n_9c52c78e",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-03",
+      "colEnd": "chapter-03"
+    },
+    {
+      "id": "card-d5378e10",
+      "noteUid": "n_4e135c8c",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-04",
+      "colEnd": "chapter-04"
+    },
+    {
+      "id": "card-8c0fb5d4",
+      "noteUid": "n_d0f2cde4",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-05",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-23bb79d2",
+      "noteUid": "n_64734048",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-06"
+    },
+    {
+      "id": "card-9752ff11",
+      "noteUid": "n_a7ffc7f9",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-07",
+      "colEnd": "chapter-07"
+    },
+    {
+      "id": "card-21ee36dc",
+      "noteUid": "n_382d63e3",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-08",
+      "colEnd": "chapter-08"
+    },
+    {
+      "id": "card-ed6dd322",
+      "noteUid": "n_9b0cfc20",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-09",
+      "colEnd": "chapter-09"
+    },
+    {
+      "id": "card-ea72e654",
+      "noteUid": "n_1b19e7e5",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-10",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-48277e38",
+      "noteUid": "n_efe4cee5",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-11"
+    },
+    {
+      "id": "card-4aa80973",
+      "noteUid": "n_798e853c",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-12",
+      "colEnd": "chapter-12"
+    },
+    {
+      "id": "card-e1db7947",
+      "noteUid": "n_bf414f1f",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-13",
+      "colEnd": "chapter-13"
+    },
+    {
+      "id": "card-843dfdb2",
+      "noteUid": "n_68460b89",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-14",
+      "colEnd": "chapter-14"
+    },
+    {
+      "id": "card-72c64f41",
+      "noteUid": "n_fab6497c",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-15",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-747f2f88",
+      "noteUid": "n_0d61d7d9",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-16"
+    },
+    {
+      "id": "card-e297d535",
+      "noteUid": "n_272a6cf4",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-17",
+      "colEnd": "chapter-17"
+    },
+    {
+      "id": "card-1e534a56",
+      "noteUid": "n_c0dcf319",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-18",
+      "colEnd": "chapter-18"
+    },
+    {
+      "id": "card-5151f296",
+      "noteUid": "n_acb4e233",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-19",
+      "colEnd": "chapter-19"
+    },
+    {
+      "id": "card-19a1e161",
+      "noteUid": "n_6c4d4831",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-20",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-e7f07771",
+      "noteUid": "n_a9683efd",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-21",
+      "colEnd": "chapter-21"
+    },
+    {
+      "id": "card-b6c589e1",
+      "noteUid": "n_b30e64c1",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-22",
+      "colEnd": "chapter-22"
+    },
+    {
+      "id": "card-3efc1d5e",
+      "noteUid": "n_59f06775",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-23",
+      "colEnd": "chapter-23"
+    },
+    {
+      "id": "card-8bae4c1b",
+      "noteUid": "n_6edaef0d",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-24",
+      "colEnd": "chapter-24"
+    },
+    {
+      "id": "card-a6b9a4db",
+      "noteUid": "n_9b7ddce9",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-25",
+      "colEnd": "chapter-25"
+    },
+    {
+      "id": "card-02742c21",
+      "noteUid": "n_9415b507",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-26",
+      "colEnd": "chapter-26"
+    },
+    {
+      "id": "card-bd1d52f1",
+      "noteUid": "n_ad0be081",
+      "rowId": "twenty-seven-chapter-chapters",
+      "colStart": "chapter-27",
+      "colEnd": "chapter-27"
+    }
+  ],
+  "hiddenRows": [],
+  "hiddenCols": [],
+  "presets": [],
+  "colOrder": [],
+  "collapsedRowGroups": [],
+  "collapsedColGroups": [],
+  "zoom": 1,
+  "views": [],
+  "members": [
+    "twenty-seven-chapter-acts",
+    "twenty-seven-chapter-chapters"
+  ],
+  "rowOrder": [
+    "twenty-seven-chapter-acts",
+    "twenty-seven-chapter-chapters"
+  ],
+  "rowGroupOrder": [
+    "27-Chapter Method"
+  ],
+  "rowGroups": {
+    "twenty-seven-chapter-acts": "27-Chapter Method",
+    "twenty-seven-chapter-chapters": "27-Chapter Method"
+  }
+}

@@ -1,0 +1,457 @@
+{
+  "id": "journeys",
+  "name": "Journeys",
+  "description": "A character leaves the familiar, is tested and comes back changed: fantasy, adventure, coming of age. Each act, stage and beat where it usually falls in a three-act book of 20 chapters.",
+  "cards": [
+    {
+      "id": "card-d5bae9f8",
+      "noteUid": "n_70759484",
+      "rowId": "heros-journey-acts",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-488fbee7",
+      "noteUid": "n_0793665f",
+      "rowId": "heros-journey-acts",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-374d449f",
+      "noteUid": "n_4a22f5fe",
+      "rowId": "heros-journey-acts",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-f0dfb007",
+      "noteUid": "n_a3e4d523",
+      "rowId": "heros-journey-stages",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-01"
+    },
+    {
+      "id": "card-d4be221a",
+      "noteUid": "n_3955e990",
+      "rowId": "heros-journey-stages",
+      "colStart": "chapter-02",
+      "colEnd": "chapter-02"
+    },
+    {
+      "id": "card-14a0448a",
+      "noteUid": "n_55462f2c",
+      "rowId": "heros-journey-stages",
+      "colStart": "chapter-03",
+      "colEnd": "chapter-03"
+    },
+    {
+      "id": "card-7743b043",
+      "noteUid": "n_c440c47e",
+      "rowId": "heros-journey-stages",
+      "colStart": "chapter-04",
+      "colEnd": "chapter-04"
+    },
+    {
+      "id": "card-2f1a630b",
+      "noteUid": "n_8321b9f0",
+      "rowId": "heros-journey-stages",
+      "colStart": "chapter-05",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-c590b84b",
+      "noteUid": "n_e009ff51",
+      "rowId": "heros-journey-stages",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-08"
+    },
+    {
+      "id": "card-30c6ca75",
+      "noteUid": "n_cb82a071",
+      "rowId": "heros-journey-stages",
+      "colStart": "chapter-09",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-6c120741",
+      "noteUid": "n_f24fd767",
+      "rowId": "heros-journey-stages",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-12"
+    },
+    {
+      "id": "card-e9071efc",
+      "noteUid": "n_caf586c4",
+      "rowId": "heros-journey-stages",
+      "colStart": "chapter-13",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-0210471f",
+      "noteUid": "n_09cd602d",
+      "rowId": "heros-journey-stages",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-17"
+    },
+    {
+      "id": "card-65a05173",
+      "noteUid": "n_1a8a00df",
+      "rowId": "heros-journey-stages",
+      "colStart": "chapter-18",
+      "colEnd": "chapter-19"
+    },
+    {
+      "id": "card-c5736284",
+      "noteUid": "n_45c08800",
+      "rowId": "heros-journey-stages",
+      "colStart": "chapter-20",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-7c19f774",
+      "noteUid": "n_499e2ff8",
+      "rowId": "story-circle-acts",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-5d0119cc",
+      "noteUid": "n_2b191efa",
+      "rowId": "story-circle-acts",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-5d205eb4",
+      "noteUid": "n_9c558e25",
+      "rowId": "story-circle-acts",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-5f3eeee1",
+      "noteUid": "n_cefdf3e7",
+      "rowId": "story-circle-beats",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-01"
+    },
+    {
+      "id": "card-378295ad",
+      "noteUid": "n_03c3893b",
+      "rowId": "story-circle-beats",
+      "colStart": "chapter-02",
+      "colEnd": "chapter-03"
+    },
+    {
+      "id": "card-543a56a9",
+      "noteUid": "n_c369484a",
+      "rowId": "story-circle-beats",
+      "colStart": "chapter-05",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-de62f806",
+      "noteUid": "n_4226c685",
+      "rowId": "story-circle-beats",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-1a926a61",
+      "noteUid": "n_bbffa8bb",
+      "rowId": "story-circle-beats",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-11"
+    },
+    {
+      "id": "card-b4609ac3",
+      "noteUid": "n_29866eb8",
+      "rowId": "story-circle-beats",
+      "colStart": "chapter-12",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-25752b9b",
+      "noteUid": "n_2b53742c",
+      "rowId": "story-circle-beats",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-18"
+    },
+    {
+      "id": "card-18dbb798",
+      "noteUid": "n_e5250a78",
+      "rowId": "story-circle-beats",
+      "colStart": "chapter-19",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-536f9d17",
+      "noteUid": "n_9dee8dde",
+      "rowId": "heroines-journey-acts",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-46166ead",
+      "noteUid": "n_dbfc3988",
+      "rowId": "heroines-journey-acts",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-33c109d6",
+      "noteUid": "n_28c36ba0",
+      "rowId": "heroines-journey-beats",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-02"
+    },
+    {
+      "id": "card-713f0883",
+      "noteUid": "n_80a68975",
+      "rowId": "heroines-journey-beats",
+      "colStart": "chapter-03",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-6dac499f",
+      "noteUid": "n_ed60c7a5",
+      "rowId": "heroines-journey-beats",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-08"
+    },
+    {
+      "id": "card-c8256b43",
+      "noteUid": "n_4f29d013",
+      "rowId": "heroines-journey-beats",
+      "colStart": "chapter-09",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-160a8884",
+      "noteUid": "n_18d53fe8",
+      "rowId": "heroines-journey-beats",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-11"
+    },
+    {
+      "id": "card-9f3f9db3",
+      "noteUid": "n_ccf918e8",
+      "rowId": "heroines-journey-beats",
+      "colStart": "chapter-12",
+      "colEnd": "chapter-14"
+    },
+    {
+      "id": "card-8760dd38",
+      "noteUid": "n_1675b6c4",
+      "rowId": "heroines-journey-beats",
+      "colStart": "chapter-15",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-62fdef2d",
+      "noteUid": "n_08d0b3f9",
+      "rowId": "heroines-journey-beats",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-17"
+    },
+    {
+      "id": "card-60bb8f62",
+      "noteUid": "n_2d2b8626",
+      "rowId": "heroines-journey-beats",
+      "colStart": "chapter-18",
+      "colEnd": "chapter-19"
+    },
+    {
+      "id": "card-fe9a0c61",
+      "noteUid": "n_71e99686",
+      "rowId": "heroines-journey-beats",
+      "colStart": "chapter-20",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-7ba96b84",
+      "noteUid": "n_4ed107dc",
+      "rowId": "campbell-acts",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-fc2d34bb",
+      "noteUid": "n_98971672",
+      "rowId": "campbell-acts",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-f5605a3a",
+      "noteUid": "n_bfcc9705",
+      "rowId": "campbell-acts",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-20"
+    },
+    {
+      "id": "card-5c0a4055",
+      "noteUid": "n_3d82892f",
+      "rowId": "campbell-beats",
+      "colStart": "chapter-01",
+      "colEnd": "chapter-01"
+    },
+    {
+      "id": "card-db4ea4b1",
+      "noteUid": "n_0ff7500e",
+      "rowId": "campbell-beats",
+      "colStart": "chapter-02",
+      "colEnd": "chapter-02"
+    },
+    {
+      "id": "card-190a32f7",
+      "noteUid": "n_ea36a203",
+      "rowId": "campbell-beats",
+      "colStart": "chapter-03",
+      "colEnd": "chapter-03"
+    },
+    {
+      "id": "card-8776ea9b",
+      "noteUid": "n_78c695e1",
+      "rowId": "campbell-beats",
+      "colStart": "chapter-04",
+      "colEnd": "chapter-04"
+    },
+    {
+      "id": "card-5143c34d",
+      "noteUid": "n_0a0b23ca",
+      "rowId": "campbell-beats",
+      "colStart": "chapter-05",
+      "colEnd": "chapter-05"
+    },
+    {
+      "id": "card-b033be00",
+      "noteUid": "n_22ad2696",
+      "rowId": "campbell-beats",
+      "colStart": "chapter-06",
+      "colEnd": "chapter-08"
+    },
+    {
+      "id": "card-0a104741",
+      "noteUid": "n_571b676d",
+      "rowId": "campbell-beats",
+      "colStart": "chapter-09",
+      "colEnd": "chapter-09"
+    },
+    {
+      "id": "card-7244a6b5",
+      "noteUid": "n_ba063778",
+      "rowId": "campbell-beats",
+      "colStart": "chapter-10",
+      "colEnd": "chapter-10"
+    },
+    {
+      "id": "card-d2f5d7c0",
+      "noteUid": "n_5798e896",
+      "rowId": "campbell-beats",
+      "colStart": "chapter-11",
+      "colEnd": "chapter-12"
+    },
+    {
+      "id": "card-d0774ea8",
+      "noteUid": "n_37b5cc25",
+      "rowId": "campbell-beats",
+      "colStart": "chapter-13",
+      "colEnd": "chapter-13"
+    },
+    {
+      "id": "card-75fa6a64",
+      "noteUid": "n_e1e1e3ae",
+      "rowId": "campbell-beats",
+      "colStart": "chapter-14",
+      "colEnd": "chapter-15"
+    },
+    {
+      "id": "card-211615b7",
+      "noteUid": "n_d47b5ab2",
+      "rowId": "campbell-beats",
+      "colStart": "chapter-16",
+      "colEnd": "chapter-16"
+    },
+    {
+      "id": "card-2be20b15",
+      "noteUid": "n_fe7550a5",
+      "rowId": "campbell-beats",
+      "colStart": "chapter-17",
+      "colEnd": "chapter-17"
+    },
+    {
+      "id": "card-4d1c9ff0",
+      "noteUid": "n_98d18ef7",
+      "rowId": "campbell-beats",
+      "colStart": "chapter-17",
+      "colEnd": "chapter-17"
+    },
+    {
+      "id": "card-fb72a97a",
+      "noteUid": "n_1d67ab62",
+      "rowId": "campbell-beats",
+      "colStart": "chapter-18",
+      "colEnd": "chapter-18"
+    },
+    {
+      "id": "card-6eb7e2be",
+      "noteUid": "n_6d266777",
+      "rowId": "campbell-beats",
+      "colStart": "chapter-19",
+      "colEnd": "chapter-19"
+    },
+    {
+      "id": "card-a24c4aca",
+      "noteUid": "n_5c5c0b80",
+      "rowId": "campbell-beats",
+      "colStart": "chapter-20",
+      "colEnd": "chapter-20"
+    }
+  ],
+  "hiddenRows": [],
+  "hiddenCols": [],
+  "presets": [],
+  "colOrder": [],
+  "collapsedRowGroups": [],
+  "collapsedColGroups": [],
+  "zoom": 1,
+  "views": [],
+  "members": [
+    "heros-journey-acts",
+    "heros-journey-stages",
+    "story-circle-acts",
+    "story-circle-beats",
+    "heroines-journey-acts",
+    "heroines-journey-beats",
+    "campbell-acts",
+    "campbell-beats"
+  ],
+  "rowOrder": [
+    "heros-journey-acts",
+    "heros-journey-stages",
+    "story-circle-acts",
+    "story-circle-beats",
+    "heroines-journey-acts",
+    "heroines-journey-beats",
+    "campbell-acts",
+    "campbell-beats"
+  ],
+  "rowGroupOrder": [
+    "Hero's Journey",
+    "Story Circle",
+    "Heroine's Journey",
+    "Campbell's Monomyth"
+  ],
+  "rowGroups": {
+    "heros-journey-acts": "Hero's Journey",
+    "heros-journey-stages": "Hero's Journey",
+    "story-circle-acts": "Story Circle",
+    "story-circle-beats": "Story Circle",
+    "heroines-journey-acts": "Heroine's Journey",
+    "heroines-journey-beats": "Heroine's Journey",
+    "campbell-acts": "Campbell's Monomyth",
+    "campbell-beats": "Campbell's Monomyth"
+  }
+}
