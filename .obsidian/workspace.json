@@ -22,7 +22,20 @@
             }
           },
           {
-            "id": "41f46cf04b91539d",
+            "id": "035d81d3e57a7a76",
+            "type": "leaf",
+            "state": {
+              "type": "zyx-plot-board",
+              "state": {
+                "root": "Projects/ZyxPlot/Zyx Stories",
+                "boardId": "main"
+              },
+              "icon": "layout-grid",
+              "title": "Zyx Stories — board"
+            }
+          },
+          {
+            "id": "4dcacde8c20dbcb4",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -34,22 +47,9 @@
               "icon": "lucide-file",
               "title": "Thettana"
             }
-          },
-          {
-            "id": "035d81d3e57a7a76",
-            "type": "leaf",
-            "state": {
-              "type": "zyx-plot-board",
-              "state": {
-                "root": "Projects/ZyxPlot/Zyx Stories",
-                "boardId": "thettana"
-              },
-              "icon": "layout-grid",
-              "title": "Zyx Stories — board"
-            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -219,8 +219,17 @@
   },
   "active": "035d81d3e57a7a76",
   "lastOpenFiles": [
-    "Home.md",
+    "Projects/ZyxPlot/Zyx Stories.zyxp",
     "WorldBuilding/Thettana/Thettana.md",
+    "Projects/ZyxPlot/Zyx Stories/boards/main/notes/376-640-bc.md",
+    "Projects/ZyxPlot/Zyx Stories/boards/thettana/notes/she-first-find-the-issue-stars-will-collide.md",
+    "Projects/ZyxPlot/Zyx Stories/places/senkor-s-office.md",
+    "Projects/ZyxPlot/Zyx Stories/places/office.md",
+    "Projects/ZyxPlot/Zyx Stories/places/library.md",
+    "Projects/ZyxPlot/Zyx Stories/places/instrument-room.md",
+    "Projects/ZyxPlot/Zyx Stories/places/home.md",
+    "Projects/ZyxPlot/Zyx Stories/places",
+    "Home.md",
     "Projects/ZyxPlot/Zyx Stories/boards/main/notes/book-1.md",
     "Projects/ZyxPlot/Zyx Stories/boards/main/notes/manuscript-book-1.md",
     "Projects/ZyxPlot/Zyx Stories/boards/main/notes/act-1-short-stories.md",
@@ -230,7 +239,6 @@
     "Projects/ZyxPlot/Zyx Stories/boards/main/notes/210-110-bc.md",
     "Projects/ZyxPlot/Zyx Stories/boards/main/notes/1.md",
     "Projects/ZyxPlot/Zyx Stories/boards/main/notes/8327-5.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/main/notes/376-640-bc.md",
     "Projects/ZyxPlot/Zyx Stories/boards/thettana/notes/manuscript-the-last-calculation.md",
     "Projects/ZyxPlot/Zyx Stories/boards/thettana/notes/prepared-dinner-codex-is-reality.md",
     "Projects/ZyxPlot/Zyx Stories/boards/thettana/notes/manuscript-legacy-technology.md",
@@ -238,13 +246,6 @@
     "Projects/ZyxPlot/Zyx Stories/boards/thettana/notes/manuscript-warning.md",
     "Projects/ZyxPlot/Zyx Stories/boards/thettana/notes/manuscript-myth.md",
     "Projects/ZyxPlot/Zyx Stories/boards/thettana/notes/manuscript-promotion.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/thettana/notes/manuscript-summon.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/thettana/notes/manuscript-status-report.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/main/notes/publishing-on-wattpad.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/main/colgroups/1-thettans-the-great-exodus.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/main/notes/18-969-3-vc.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/main/notes/2027-ad.md",
-    "Projects/ZyxPlot/Zyx Stories/boards/main/timeline/book-1.md",
     "Projects/ZyxPlot/Zyx Stories/calendars.json",
     "WorldBuilding/Thettana",
     "WorldBuilding",
@@ -252,8 +253,6 @@
     "Projects/ZyxPlot/Zyx Stories/boards/thettana/notes",
     "Projects/ZyxPlot/Zyx Stories/boards/thettana/colgroups",
     "Projects/ZyxPlot/Zyx Stories/boards/thettana/timeline",
-    "Projects/ZyxPlot/Zyx Stories/boards/thettana",
-    "Projects/ZyxPlot/Zyx Stories.zyxp",
-    "Projects/ZyxPlot/Zyx Stories/project.json"
+    "Projects/ZyxPlot/Zyx Stories/boards/thettana"
   ]
 }
